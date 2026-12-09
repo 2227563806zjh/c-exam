@@ -1,4 +1,4 @@
-const CACHE = 'cet4-pwa-v1-20261209';
+﻿const CACHE = 'cet4-pwa-v2-20261209b';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-180.png', './icon-maskable-512.png'];
 
 self.addEventListener('install', event => {
@@ -36,3 +36,4 @@ self.addEventListener('fetch', event => {
     })
   );
 });
+
